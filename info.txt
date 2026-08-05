@@ -1,0 +1,2 @@
+This repository is created for Case Study Project Lab 03 : Repository management Lab
+It demonstrates basis github instructions
